@@ -1,0 +1,397 @@
+.behavioral-practice {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Header */
+.behavioral-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.header-info h1 {
+  color: #333;
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.header-info p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.progress-info {
+  background: #667eea;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Content Layout */
+.behavioral-content {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 2rem;
+}
+
+/* Question Section */
+.question-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.question-header h2 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+.question-tip {
+  display: block;
+  background: #fff3cd;
+  color: #856404;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+/* Answer Input */
+.answer-section {
+  margin-bottom: 2rem;
+}
+
+.answer-input {
+  width: 100%;
+  padding: 1.5rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 200px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.answer-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.answer-input::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.word-count {
+  text-align: right;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* Recording Section */
+.recording-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.recording-section h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.recording-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.recording-btn {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.recording-btn.recording {
+  background: #dc3545;
+  border-color: #dc3545;
+}
+
+.recording-timer {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Analysis Section */
+.analysis-section {
+  position: sticky;
+  top: 2rem;
+  height: fit-content;
+}
+
+.analysis-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.analysis-card h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* Score Overview */
+.score-overview {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.overall-score {
+  flex-shrink: 0;
+}
+
+.score-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.score-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.score-breakdown {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.score-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.score-item .score-label {
+  min-width: 80px;
+  color: #333;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.score-bar {
+  flex: 1;
+  height: 8px;
+  background: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.5s ease;
+}
+
+.score-fill.clarity { background: #667eea; }
+.score-fill.structure { background: #4ecdc4; }
+.score-fill.relevance { background: #ff6b6b; }
+.score-fill.confidence { background: #ffd93d; }
+
+.score-item .score-value {
+  min-width: 40px;
+  text-align: right;
+  color: #333;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Feedback Section */
+.feedback-section {
+  margin-bottom: 2rem;
+}
+
+.feedback-section h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.feedback-message {
+  background: #e7f3ff;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.improvements h4 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.improvements ul {
+  color: #666;
+  padding-left: 1.5rem;
+}
+
+.improvements li {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+/* STAR Guide */
+.star-guide {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.star-guide h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.star-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.star-step {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.step-letter {
+  width: 30px;
+  height: 30px;
+  background: #667eea;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+  font-size: 0.9rem;
+}
+
+.step-content strong {
+  color: #333;
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.step-content p {
+  color: #666;
+  font-size: 0.8rem;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* Loading State */
+.behavioral-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .behavioral-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .analysis-section {
+    position: static;
+  }
+  
+  .score-overview {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .behavioral-practice {
+    padding: 1rem;
+  }
+  
+  .behavioral-header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .star-steps {
+    grid-template-columns: 1fr;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .question-card,
+  .analysis-card {
+    padding: 1.5rem;
+  }
+  
+  .header-info h1 {
+    font-size: 1.5rem;
+  }
+}
